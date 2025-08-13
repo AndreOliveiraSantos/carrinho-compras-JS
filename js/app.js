@@ -3,9 +3,22 @@ limpar ();
 
 function adicionar () {
     let produto = document.getElementById('produto').value;
+    let quantidadeProduto = document.getElementById('quantidade').value;
+
+    // Verificar se o produto selecionado é válido
+    if (!produto || produto.trim() === '') {
+        alert('Produto inválido. Por favor, insira um produto.');
+        return;
+    }
+
+    // Verificar se a quantidade inserida é válida
+    if (isNaN(quantidadeProduto) || quantidadeProduto <= 0) {
+        alert('Quantidade inválida. Por favor, insira um número maior que zero.');
+        return;
+    }
+
     let nomeProduto = produto.split('-')[0];
     let valorUnitario = produto.split('R$')[1];
-    let quantidadeProduto = document.getElementById('quantidade').value;
     
     let precoTotal = quantidadeProduto * valorUnitario;
     
