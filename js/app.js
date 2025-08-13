@@ -10,7 +10,9 @@ function adicionar () {
     let precoTotal = quantidadeProduto * valorUnitario;
     
     let produtoCarrinho = document.getElementById('lista-produtos');
-    produtoCarrinho.innerHTML = produtoCarrinho.innerHTML + `<section class="carrinho__produtos__produto"><span class="texto-azul">${quantidadeProduto} </span>${nomeProduto}<span class="texto-azul">${precoTotal}</span></section>`;
+    produtoCarrinho.innerHTML = produtoCarrinho.innerHTML + `<section class="carrinho__produtos__produto">
+    <span class="texto-azul">${quantidadeProduto} </span>${nomeProduto}
+    <span class="texto-azul">${precoTotal}</span></section>`;
 
     totalProdutos = totalProdutos + precoTotal;
     let campoTotal = document.getElementById('valor-total');
